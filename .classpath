@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+    <classpathentry kind="src" path="JDBCProgram_Day_6/JDBCProgram_Day_6"/>
+    <classpathentry kind="lib" path="JDBCProgram_Day_6/JDBCProgram_Day_6/lib/mysql-connector-j-26.10.0.jar"/>
+    <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-24"/>
+    <classpathentry kind="output" path="bin"/>
+</classpath>

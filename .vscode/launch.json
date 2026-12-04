@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run BankApp",
+            "request": "launch",
+            "mainClass": "Day_5_and_Day_6.JDBCProgram_Day_6.miniProject.BankApp",
+            "projectName": "JDBCProgram_Day_6"
+        }
+    ]
+}
